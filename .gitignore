@@ -7,7 +7,7 @@ classes/
 /.idea/
 /.idea
 # eclipse
-
+.idea
 *.launch
 
 # idea
