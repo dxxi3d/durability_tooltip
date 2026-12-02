@@ -50,9 +50,7 @@ publishMods {
     file = tasks.named<Jar>("jar").flatMap { it.archiveFile }
     displayName = "Durability Tooltip ${project.version}"
     version = project.version.toString()
-    changelog = providers.gradleProperty("changelog")
-        .orElse(providers.environmentVariable("CHANGELOG"))
-        .orElse("Release ${project.version}")
+    changelog = ""
     type = STABLE
     modLoaders.add("fabric")
     dryRun = providers.gradleProperty("dryRun").map(String::toBoolean).orElse(false)
